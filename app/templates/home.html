@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}{{ company.name }} | Обзор{% endblock %}
+
+{% block content %}
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ page.eyebrow }}</p>
+      <h1>{{ page.headline }}</h1>
+      <p class="hero-body">{{ page.body }}</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="/services">Открыть услуги</a>
+        <a class="button button-ghost" href="/library">Перейти в библиотеку</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="hero-orbit"></div>
+      <div class="hero-card">
+        <span>Рабочие клиентские материалы</span>
+        <strong>11 активных файлов</strong>
+        <p>PDF, Word и PowerPoint материалы, размещённые на клиентских страницах сервиса.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="metrics">
+    {% for item in metrics %}
+      <article class="metric-card">
+        <strong>{{ item.value }}</strong>
+        <span>{{ item.label }}</span>
+      </article>
+    {% endfor %}
+  </section>
+
+  <section class="split-section">
+    <div class="split-heading">
+      <p class="eyebrow">Что именно продаёт Northwind</p>
+      <h2>Сервисные продукты, собранные как система поставки результата, а не как набор абстрактных обещаний.</h2>
+    </div>
+    <div class="sector-grid">
+      {% for item in sectors %}
+        <article class="info-card">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.body }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="featured-section">
+    <div class="section-heading">
+      <p class="eyebrow">Ключевые файлы</p>
+      <h2>Публичные материалы, опубликованные напрямую из рабочего архива.</h2>
+    </div>
+    <div class="document-grid">
+      {% for document in featured_documents %}
+        {% include "partials/document_card.html" %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="team-section">
+    <div class="section-heading">
+      <p class="eyebrow">Ключевые сотрудники</p>
+      <h2>Четыре профиля, которые регулярно встречаются в опубликованном наборе документов.</h2>
+    </div>
+    <div class="team-grid">
+      {% for member in team %}
+        <article class="team-card">
+          <span class="team-role">{{ member.role }}</span>
+          <h3>{{ member.name }}</h3>
+          <p>{{ member.bio }}</p>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+{% endblock %}

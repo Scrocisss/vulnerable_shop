@@ -1,0 +1,13 @@
+services:
+  northwind-web:
+    build:
+      context: .
+    container_name: northwind-web
+    ports:
+      - "0.0.0.0:8080:8080"
+    restart: unless-stopped
+    volumes:
+      - ./app/data/site_content.json:/app/app/data/site_content.json
+      - ./app/templates:/app/app/templates
+      - ./app/static:/app/app/static
+      - ./storage/documents:/app/storage/documents

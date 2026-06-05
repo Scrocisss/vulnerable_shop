@@ -1,0 +1,25 @@
+<article class="document-card accent-{{ document.accent }}">
+  <div class="document-topline">
+    <span class="document-type">{{ document.type }}</span>
+    <span class="document-audience">{{ document.audience }}</span>
+  </div>
+  <h3>{{ document.title }}</h3>
+  <p>{{ document.summary }}</p>
+  <dl class="document-meta">
+    <div>
+      <dt>Ответственный</dt>
+      <dd>{{ document.author_display }}</dd>
+    </div>
+    <div>
+      <dt>Файл</dt>
+      <dd class="meta-file" title="{{ document.filename }}">{{ document.filename }}</dd>
+    </div>
+    <div>
+      <dt>Размер</dt>
+      <dd>{{ document.size_label or "ожидается" }}</dd>
+    </div>
+  </dl>
+  <a class="document-link" href="{{ url_for('documents', filename=document.filename) }}" target="_blank" rel="noreferrer">
+    Открыть документ
+  </a>
+</article>

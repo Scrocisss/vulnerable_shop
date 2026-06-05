@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}{{ company.name }}{% endblock %}</title>
+    <meta name="description" content="{{ company.description }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/site.css') }}">
+    <script defer src="{{ url_for('static', filename='js/site.js') }}"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="/">
+          <span class="brand-mark">NW</span>
+          <span class="brand-copy">
+            <strong>{{ company.name }}</strong>
+            <small>{{ company.headquarters }}</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Основная навигация">
+          {% for item in navigation %}
+            <a href="{{ item.href }}">{{ item.label }}</a>
+          {% endfor %}
+        </nav>
+      </header>
+
+      <main>
+        {% block content %}{% endblock %}
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <p class="footer-eyebrow">{{ footer.eyebrow }}</p>
+          <p class="footer-statement">{{ footer.statement }}</p>
+        </div>
+        <div class="footer-contact">
+          <span>Общая почта</span>
+          <a href="mailto:{{ company.support_email }}">{{ company.support_email }}</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

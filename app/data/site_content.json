@@ -1,0 +1,331 @@
+{
+  "company": {
+    "name": "Northwind Atelier",
+    "tagline": "Полевой сервисный дизайн для команд, которым нужен не шум, а управляемый результат.",
+    "description": "Northwind Atelier помогает операторам в энергетике, логистике и инфраструктурных сервисах запускать новые площадки, перестраивать подрядные контуры и закрывать регуляторные разрывы без потери темпа.",
+    "headquarters": "Екатеринбург, Россия",
+    "support_email": "support@vulnlab.local",
+    "phone": "+7 (343) 226-51-40"
+  },
+  "navigation": [
+    {
+      "label": "Обзор",
+      "href": "/"
+    },
+    {
+      "label": "Услуги",
+      "href": "/services"
+    },
+    {
+      "label": "Полевые материалы",
+      "href": "/intelligence"
+    },
+    {
+      "label": "Библиотека файлов",
+      "href": "/library"
+    }
+  ],
+  "footer": {
+    "eyebrow": "Northwind Atelier",
+    "statement": "Сервисная компания для запуска площадок, контроля подрядчиков и восстановления операционной устойчивости."
+  },
+  "metrics": [
+    {
+      "value": "72 часа",
+      "label": "среднее окно развёртывания новой полевой программы"
+    },
+    {
+      "value": "14 регионов",
+      "label": "активные коридоры сопровождения по ЦФО, ПФО и Северо-Западу"
+    },
+    {
+      "value": "91%",
+      "label": "доля продления годовых контрактов на сопровождение"
+    }
+  ],
+  "sectors": [
+    {
+      "title": "Командный запуск",
+      "body": "Поддержка открытия площадок, перезапуска подрядных контуров и срочных программ после внутреннего аудита."
+    },
+    {
+      "title": "Контроль подрядчиков",
+      "body": "Структурированное подключение поставщиков, документный контур и региональные пакеты готовности."
+    },
+    {
+      "title": "Полевые обзоры",
+      "body": "Риск-снимки, операционные брифы и презентации для коммерческих и управленческих команд."
+    }
+  ],
+  "services": [
+    {
+      "title": "Спринты развёртывания",
+      "summary": "Четырёхнедельные блоки запуска для операторов, открывающих новые объекты или перезапускающих зависшие программы.",
+      "details": "Команда выравнивает подрядчиков, навигацию, полевой персонал, ритм отчётности и пакет управленческих материалов ещё до первого рабочего дня."
+    },
+    {
+      "title": "Ретейнеры по контролю",
+      "summary": "Квартальное сопровождение для команд, которым нужен внешний дисциплинирующий контур без расширения собственного PMO.",
+      "details": "Основной фокус: документный контроль, дрейф соответствия, готовность партнёров и быстрые эскалации по рискам."
+    },
+    {
+      "title": "Разработка управленческих брифингов",
+      "summary": "Коммерческие нарративы, презентации и пакеты для советов, тендеров и клиентских комитетов.",
+      "details": "Слайды, пояснительные записки и сопроводительные документы собираются так, чтобы путь от поля до управленческого решения был прямым и проверяемым."
+    }
+  ],
+  "intelligence_tracks": [
+    {
+      "title": "Региональная готовность",
+      "body": "Пакеты по площадкам с оценкой доступности подрядчиков, сценариев доступа и рисков по срокам поставок."
+    },
+    {
+      "title": "Передача клиента",
+      "body": "Наборы материалов для входящей аккаунт-команды, сервисных владельцев и локальных руководителей запуска."
+    },
+    {
+      "title": "Восстановление после аудита",
+      "body": "Рабочие тетради, где нарушения связаны с владельцами, сроками и контрольными точками эскалации."
+    }
+  ],
+  "team": [
+    {
+      "name": "Денис Мельников",
+      "role": "Руководитель по операционному проектированию",
+      "bio": "Отвечает за пакеты полевого запуска и управленческие истории для инфраструктурных клиентов."
+    },
+    {
+      "name": "Марина Ковалева",
+      "role": "Директор клиентских запусков",
+      "bio": "Ведёт передачу аккаунтов, сервисные сетки и коммерческие наборы для старта новых контрактов."
+    },
+    {
+      "name": "Оксана Лебедева",
+      "role": "Менеджер программ контроля",
+      "bio": "Строит контуры восстановления после аудита, пакеты подрядной документации и рабочие тетради по контролю."
+    },
+    {
+      "name": "Павел Воронин",
+      "role": "Руководитель региональной аналитики",
+      "bio": "Собирает обзоры готовности, переходные графики и брифинги для операционных спонсоров."
+    }
+  ],
+  "pages": {
+    "home": {
+      "eyebrow": "Запуск сервисных программ под нагрузкой",
+      "headline": "Операционный запуск и сопровождение для инфраструктурных сервисов.",
+      "body": "Northwind Atelier объединяет планирование развёртывания, контроль подрядчиков и управленческие коммуникации для операторов, которые открывают площадки, перестраивают сервисные контуры или выходят из аудиторного давления. На сайте размещены те же брифинги, рабочие файлы и презентации, которые обычно сопровождают активные продажи и запуск услуг.",
+      "featured_documents": [
+        "capability-overview",
+        "client-transition-timeline",
+        "service-level-briefing",
+        "launch-governance-brief",
+        "partner-onboarding-dossier"
+      ]
+    },
+    "services": {
+      "eyebrow": "Сервисные линии",
+      "headline": "Программы для операторов, у которых дедлайны, подрядчики и проверки идут одновременно.",
+      "body": "Каждая сервисная линия сопровождается набором документов, которые используются во время коммерческого цикла, внедрения и клиентского обзора."
+    },
+    "intelligence": {
+      "eyebrow": "Полевые материалы",
+      "headline": "Рабочие файлы, превращающие разрозненные сигналы площадки в управляемый курс.",
+      "body": "Региональные обзоры и переходные пакеты публикуются рядом с сервисным нарративом, чтобы потенциальный клиент видел не только обещание, но и рабочий след команды."
+    },
+    "library": {
+      "eyebrow": "Библиотека файлов",
+      "headline": "Клиентские документы, опубликованные напрямую из операционного архива.",
+      "body": "В библиотеке размещены исходные PDF, Word и PowerPoint файлы. Они сохранены в нативных форматах, вместе с исходными метаданными авторства и служебных контактов."
+    }
+  },
+  "documents": [
+    {
+      "id": "capability-overview",
+      "title": "Обзор компетенций",
+      "filename": "northwind_capability_overview.pdf",
+      "type": "PDF",
+      "page": "services",
+      "author": "Denis Melnikov",
+      "modified_by": "Denis Melnikov",
+      "author_email": "denis.melnikov@vulnlab.local",
+      "modified_by_email": "denis.melnikov@vulnlab.local",
+      "author_display": "Денис Мельников",
+      "modified_by_display": "Денис Мельников",
+      "summary": "Профиль компании и сервисных направлений для поздних стадий продаж и клиентских встреч.",
+      "audience": "Коммерческие руководители",
+      "accent": "copper",
+      "size_label": "129 kB"
+    },
+    {
+      "id": "mobilisation-grid",
+      "title": "Матрица услуг по полевому развёртыванию",
+      "filename": "field_deployment_service_grid.docx",
+      "type": "DOCX",
+      "page": "services",
+      "author": "Marina Kovaleva",
+      "modified_by": "Marina Kovaleva",
+      "author_email": "marina.kovaleva@vulnlab.local",
+      "modified_by_email": "marina.kovaleva@vulnlab.local",
+      "author_display": "Марина Ковалева",
+      "modified_by_display": "Марина Ковалева",
+      "summary": "Построчная структура спринта запуска: состав работ, зависимости и ожидания по персоналу.",
+      "audience": "Координаторы запусков",
+      "accent": "ice",
+      "size_label": "103 kB"
+    },
+    {
+      "id": "site-readiness-checklist",
+      "title": "Чек-лист готовности площадки",
+      "filename": "site_readiness_checklist.pdf",
+      "type": "PDF",
+      "page": "services",
+      "author": "Marina Kovaleva",
+      "modified_by": "Marina Kovaleva",
+      "author_email": "marina.kovaleva@vulnlab.local",
+      "modified_by_email": "marina.kovaleva@vulnlab.local",
+      "author_display": "Марина Ковалева",
+      "modified_by_display": "Марина Ковалева",
+      "summary": "Предстартовая проверка доступа, подрядчиков, навигации и ключевых точек запуска.",
+      "audience": "Полевые менеджеры",
+      "accent": "sand",
+      "size_label": "128 kB"
+    },
+    {
+      "id": "launch-governance-brief",
+      "title": "Брифинг по запуску и контролю",
+      "filename": "launch_governance_briefing.pptx",
+      "type": "PPTX",
+      "page": "services",
+      "author": "Denis Melnikov",
+      "modified_by": "Denis Melnikov",
+      "author_email": "denis.melnikov@vulnlab.local",
+      "modified_by_email": "denis.melnikov@vulnlab.local",
+      "author_display": "Денис Мельников",
+      "modified_by_display": "Денис Мельников",
+      "summary": "Презентационный пакет для запуска сервиса, контрольных встреч и управленческих синхронизаций.",
+      "audience": "Операционные спонсоры",
+      "accent": "wave",
+      "size_label": "102 kB"
+    },
+    {
+      "id": "vendor-assurance-matrix",
+      "title": "Матрица проверки подрядчиков",
+      "filename": "vendor_assurance_matrix.docx",
+      "type": "DOCX",
+      "page": "intelligence",
+      "author": "Oksana Lebedeva",
+      "modified_by": "Oksana Lebedeva",
+      "author_email": "oksana.lebedeva@vulnlab.local",
+      "modified_by_email": "oksana.lebedeva@vulnlab.local",
+      "author_display": "Оксана Лебедева",
+      "modified_by_display": "Оксана Лебедева",
+      "summary": "Региональная рабочая тетрадь для квалификации подрядчиков и корректирующих действий.",
+      "audience": "Закупки и контроль качества",
+      "accent": "teal",
+      "size_label": "98 kB"
+    },
+    {
+      "id": "escalation-playbook",
+      "title": "Сценарий эскалации инцидентов",
+      "filename": "continuity_escalation_playbook.pptx",
+      "type": "PPTX",
+      "page": "intelligence",
+      "author": "Oksana Lebedeva",
+      "modified_by": "Oksana Lebedeva",
+      "author_email": "oksana.lebedeva@vulnlab.local",
+      "modified_by_email": "oksana.lebedeva@vulnlab.local",
+      "author_display": "Оксана Лебедева",
+      "modified_by_display": "Оксана Лебедева",
+      "summary": "Презентация для руководства с триггерами, коммуникациями и владельцами эскалации.",
+      "audience": "Региональные директора",
+      "accent": "ember",
+      "size_label": "95 kB"
+    },
+    {
+      "id": "client-transition-timeline",
+      "title": "График передачи клиента",
+      "filename": "client_transition_timeline.pdf",
+      "type": "PDF",
+      "page": "intelligence",
+      "author": "Pavel Voronin",
+      "modified_by": "Pavel Voronin",
+      "author_email": "pavel.voronin@vulnlab.local",
+      "modified_by_email": "pavel.voronin@vulnlab.local",
+      "author_display": "Павел Воронин",
+      "modified_by_display": "Павел Воронин",
+      "summary": "Пошаговая шкала передачи аккаунта и стабилизации сервиса в первые 90 дней.",
+      "audience": "Руководители аккаунтов",
+      "accent": "wave",
+      "size_label": "125 kB"
+    },
+    {
+      "id": "regional-briefing",
+      "title": "Брифинг по региональной готовности",
+      "filename": "regional_readiness_briefing.pptx",
+      "type": "PPTX",
+      "page": "library",
+      "author": "Pavel Voronin",
+      "modified_by": "Pavel Voronin",
+      "author_email": "pavel.voronin@vulnlab.local",
+      "modified_by_email": "pavel.voronin@vulnlab.local",
+      "author_display": "Павел Воронин",
+      "modified_by_display": "Павел Воронин",
+      "summary": "Визуальный обзор зрелости коридоров, глубины подрядчиков и операционных узких мест.",
+      "audience": "Операционные спонсоры",
+      "accent": "steel",
+      "size_label": "93 kB"
+    },
+    {
+      "id": "service-level-briefing",
+      "title": "Обзор уровней сервиса",
+      "filename": "service_level_briefing.pptx",
+      "type": "PPTX",
+      "page": "library",
+      "author": "Denis Melnikov",
+      "modified_by": "Denis Melnikov",
+      "author_email": "denis.melnikov@vulnlab.local",
+      "modified_by_email": "denis.melnikov@vulnlab.local",
+      "author_display": "Денис Мельников",
+      "modified_by_display": "Денис Мельников",
+      "summary": "Клиентский обзор сервисных уровней, окон результата и ритма отчётности.",
+      "audience": "Закупочные комитеты",
+      "accent": "copper",
+      "size_label": "94 kB"
+    },
+    {
+      "id": "partner-onboarding-dossier",
+      "title": "Досье по подключению партнёров",
+      "filename": "partner_onboarding_dossier.docx",
+      "type": "DOCX",
+      "page": "library",
+      "author": "Marina Kovaleva",
+      "modified_by": "Marina Kovaleva",
+      "author_email": "marina.kovaleva@vulnlab.local",
+      "modified_by_email": "marina.kovaleva@vulnlab.local",
+      "author_display": "Марина Ковалева",
+      "modified_by_display": "Марина Ковалева",
+      "summary": "Публичный пакет для подключения партнёров: вводные требования, роли и рабочий порядок обмена файлами.",
+      "audience": "Клиентские команды",
+      "accent": "ice",
+      "size_label": "100 kB"
+    },
+    {
+      "id": "audit-recovery-workbook",
+      "title": "Рабочая тетрадь по восстановлению после аудита",
+      "filename": "audit_recovery_workbook.docx",
+      "type": "DOCX",
+      "page": "library",
+      "author": "Oksana Lebedeva",
+      "modified_by": "Oksana Lebedeva",
+      "author_email": "oksana.lebedeva@vulnlab.local",
+      "modified_by_email": "oksana.lebedeva@vulnlab.local",
+      "author_display": "Оксана Лебедева",
+      "modified_by_display": "Оксана Лебедева",
+      "summary": "Структурированная тетрадь для увязки замечаний, владельцев, сроков и статуса закрытия.",
+      "audience": "Команды соответствия",
+      "accent": "teal",
+      "size_label": "113 kB"
+    }
+  ]
+}

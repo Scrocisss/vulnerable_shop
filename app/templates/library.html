@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}{{ company.name }} | Библиотека файлов{% endblock %}
+
+{% block content %}
+  <section class="page-intro">
+    <p class="eyebrow">{{ page.eyebrow }}</p>
+    <h1>{{ page.headline }}</h1>
+    <p>{{ page.body }}</p>
+  </section>
+
+  <section class="library-layout">
+    <div class="library-note">
+      <span>Примечание архива</span>
+      <p>Файлы сохранены в исходных офисных форматах, чтобы клиентские команды видели те же материалы, которые используются на этапах продаж, передачи и восстановления после аудита.</p>
+    </div>
+    <div class="document-grid">
+      {% for document in documents %}
+        {% include "partials/document_card.html" %}
+      {% endfor %}
+    </div>
+  </section>
+{% endblock %}
